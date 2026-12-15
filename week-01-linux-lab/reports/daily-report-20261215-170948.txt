@@ -1,0 +1,25 @@
+================================
+       DAILY SERVER REPORT
+================================
+
+Report Date: Tue Dec 15 17:09:48 UTC 2026
+
+------ DISK INFORMATION ------
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdc       1007G  3.9G  952G   1% /
+Disk Usage: 1%
+Disk Threshold: 0%
+WARNING: Disk usage exceeds threshold!
+
+------ MEMORY INFORMATION ------
+               total        used        free      shared  buff/cache   available
+Mem:           6.7Gi       1.1Gi       5.2Gi       3.2Mi       591Mi       5.6Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+------ APPLICATION LOG SUMMARY ------
+Log File: sample.log
+Error Count: 2
+Warning Count: 1
+
+Report saved to: /mnt/c/Users/Yasaswini/OneDrive/YASHU/study/VisionSparkInternship/week-01-linux-lab/reports/daily-report-20261215-170948.txt
+Exit Status: 1
