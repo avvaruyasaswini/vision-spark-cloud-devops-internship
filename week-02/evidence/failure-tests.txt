@@ -1,0 +1,29 @@
+
+$ curl -i http://127.0.0.1:8001/
+curl: (7) Failed to connect to 127.0.0.1 port 8001 after 0 ms: Couldn't connect to server
+
+$ curl -i http://127.0.0.1:8082/
+HTTP/1.1 502 Bad Gateway
+Server: nginx/1.24.0 (Ubuntu)
+Date: Sat, 26 Dec 2026 17:46:35 GMT
+Content-Type: text/html
+Content-Length: 166
+Connection: keep-alive
+
+<html>
+<head><title>502 Bad Gateway</title></head>
+<body>
+<center><h1>502 Bad Gateway</h1></center>
+<hr><center>nginx/1.24.0 (Ubuntu)</center>
+</body>
+</html>
+
+$ curl -i http://127.0.0.1:8082/health
+HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Sat, 26 Dec 2026 17:46:35 GMT
+Content-Type: text/plain
+Content-Length: 14
+Connection: keep-alive
+
+Proxy healthy

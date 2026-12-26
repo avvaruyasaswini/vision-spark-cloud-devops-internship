@@ -1,0 +1,2 @@
+nginx: the configuration file /home/yashu/vision-spark-cloud-devops-internship/week-02/nginx.conf syntax is ok
+nginx: configuration file /home/yashu/vision-spark-cloud-devops-internship/week-02/nginx.conf test is successful
