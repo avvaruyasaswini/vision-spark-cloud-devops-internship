@@ -66,3 +66,17 @@ Python's HTTP server is for testing. `/health` checks Nginx, not the backend.
 Stop only Python with Ctrl+C, then request :8001/, :8082/ and :8082/health.
 Check `run/error.log`, restart Python with the command above, and request :8082/ again.
 
+
+## Local bare Git remote
+
+A temporary bare repository was initialized with `git init --bare`. The `main` branch was pushed to it and cloned back without changing the GitHub remote. The clone's latest three commits matched the source. See `evidence/local-remote.txt`.
+
+## Localhost lookup
+
+`getent hosts localhost` returned `::1 localhost` in this environment. `::1` is the IPv6 loopback address and refers to the local machine. See `evidence/localhost.txt`.
+
+## Forwarded headers and TLS
+
+- Browser to Nginx: HTTP on `127.0.0.1:8082`.
+- Nginx to Python: HTTP on `127.0.0.1:8001`, with `Host` and `X-Real-IP` headers set.
+- With HTTPS/TLS, the browser-to-proxy connection would be encrypted. The proxy-to-backend connection could still use HTTP or separately configured HTTPS. This lab does not implement TLS.
