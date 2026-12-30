@@ -13,6 +13,7 @@ Python http.server is for this local demonstration, not production.
 
 ## Run and inspect
 From this directory, verify a local Docker context before running:
+
     docker context show
     docker compose -p w03notice config
     docker compose -p w03notice up -d --build
@@ -21,8 +22,17 @@ From this directory, verify a local Docker context before running:
     curl -i http://127.0.0.1:8080/notice.html
 
 ## Cleanup
+
     docker compose -p w03notice down
+
 Remove only lab-created test volumes by their exact names.
+
+## Sheet 3 supplied walkthrough
+
+The unchanged Campus example is in `walkthrough/`, separate from the Library project. With project `vs-week03`, the web service became healthy, the proxy published `127.0.0.1:8080`, the Campus page returned HTTP 200, and `id` reported UID/GID 65534. See `evidence/walkthrough-up.log` and `evidence/walkthrough-test.log`.
+
+The walkthrough containers and network were removed after testing; the Library proxy was restarted and both Library pages returned HTTP 200.
+
 
 ## Verification and observations
 The proxy also joins a separate edge network so Docker Desktop can publish its loopback port; web remains only on the internal board network and drops all capabilities. The web healthcheck fetches /notice.html.
