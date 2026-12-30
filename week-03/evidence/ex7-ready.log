@@ -1,0 +1,5 @@
+NAME             IMAGE             COMMAND                  SERVICE   CREATED          STATUS                    PORTS
+w03ex7-proxy-1   nginx:alpine      "/docker-entrypoint.…"   proxy     4 seconds ago    Up 2 seconds              127.0.0.1:8080->80/tcp
+w03ex7-web-1     w03-ex7-web:lab   "python -m http.serv…"   web       45 seconds ago   Up 44 seconds (healthy)   8000/tcp
+80/tcp -> 127.0.0.1:8080
+HTTP 200

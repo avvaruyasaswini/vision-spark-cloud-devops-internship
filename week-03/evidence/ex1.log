@@ -1,0 +1,11 @@
+WSL kernel:
+5.15.167.4-microsoft-standard-WSL2
+Container kernel and process:
+5.15.167.4-microsoft-standard-WSL2
+PID1-exits
+Running:
+CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES
+All:
+CONTAINER ID   IMAGE         COMMAND                  CREATED         STATUS                              PORTS     NAMES
+82ec0185f6e7   alpine:3.21   "sh -c 'uname -r; ec…"   2 seconds ago   Exited (0) Less than a second ago             w03-ex1
+exit=0

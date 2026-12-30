@@ -1,0 +1,13 @@
+one line
+a79b9d4fa1a77645bcdbd08fcb9e0293e6f5acffaf11f1a3faaac03987c1a58e
+CONTAINER ID   IMAGE        COMMAND                  CREATED        STATUS                  PORTS     NAMES
+a79b9d4fa1a7   w03-ex3:v2   "/docker-entrypoint.…"   1 second ago   Up Less than a second   80/tcp    w03-ex4-web
+CONTAINER ID   IMAGE         COMMAND                  CREATED         STATUS                    PORTS     NAMES
+a79b9d4fa1a7   w03-ex3:v2    "/docker-entrypoint.…"   1 second ago    Up Less than a second     80/tcp    w03-ex4-web
+76f35f3da8d9   alpine:3.21   "echo 'one line'"        2 seconds ago   Exited (0) 1 second ago             w03-ex4-once
+/w03-ex4-once running=false exit=0
+/w03-ex4-web running=true exit=0
+w03-ex4-web
+/w03-ex4-web running=false exit=0
+w03-ex4-once
+w03-ex4-web

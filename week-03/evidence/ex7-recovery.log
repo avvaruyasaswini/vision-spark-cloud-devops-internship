@@ -1,0 +1,10 @@
+ Container w03ex7-web-1 Starting 
+ Container w03ex7-web-1 Started 
+NAME             IMAGE             COMMAND                  SERVICE   CREATED              STATUS                                     PORTS
+w03ex7-proxy-1   nginx:alpine      "/docker-entrypoint.…"   proxy     20 seconds ago       Up 18 seconds                              127.0.0.1:8080->80/tcp
+w03ex7-web-1     w03-ex7-web:lab   "python -m http.serv…"   web       About a minute ago   Up Less than a second (health: starting)   8000/tcp
+HTTP 502
+NAME             IMAGE             COMMAND                  SERVICE   CREATED              STATUS                             PORTS
+w03ex7-proxy-1   nginx:alpine      "/docker-entrypoint.…"   proxy     30 seconds ago       Up 28 seconds                      127.0.0.1:8080->80/tcp
+w03ex7-web-1     w03-ex7-web:lab   "python -m http.serv…"   web       About a minute ago   Up 10 seconds (health: starting)   8000/tcp
+HTTP 200

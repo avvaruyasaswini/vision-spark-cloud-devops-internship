@@ -1,0 +1,11 @@
+image=sha256:bc21487101ae47172509130ee1092cc273a831968d64b617776d1f69c81e42ab size=12089373
+A
+absent
+/w03-ex2a image=sha256:bc21487101ae47172509130ee1092cc273a831968d64b617776d1f69c81e42ab exit=0
+/w03-ex2b image=sha256:bc21487101ae47172509130ee1092cc273a831968d64b617776d1f69c81e42ab exit=0
+CONTAINER ID   IMAGE         COMMAND                  CREATED         STATUS                              PORTS     NAMES
+fd03af2a8483   alpine:3.21   "sh -c 'if test -e /…"   1 second ago    Exited (0) Less than a second ago             w03-ex2b
+2f38ad009bcb   alpine:3.21   "sh -c 'echo A > /tm…"   2 seconds ago   Exited (0) 1 second ago                       w03-ex2a
+w03-ex1
+w03-ex2a
+w03-ex2b

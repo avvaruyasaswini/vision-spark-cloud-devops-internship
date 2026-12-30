@@ -1,0 +1,53 @@
+ Image vs-notice-web:lab Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 560B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 222B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.12-slim
+#3 DONE 1.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 62B done
+#4 DONE 0.0s
+
+#5 [1/4] FROM docker.io/library/python:3.12-slim@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76
+#5 resolve docker.io/library/python:3.12-slim@sha256:df5f432ededef71dda688441d1e57f631b2427541ac6cce5cf65da41745d3f76 0.1s done
+#5 DONE 0.1s
+
+#6 [internal] load build context
+#6 transferring context: 366B done
+#6 DONE 0.0s
+
+#7 [2/4] WORKDIR /app
+#7 CACHED
+
+#8 [3/4] COPY html/ /app/
+#8 DONE 0.1s
+
+#9 [4/4] RUN useradd --system --uid 10001 appuser
+#9 0.723 useradd warning: appuser's uid 10001 is greater than SYS_UID_MAX 999
+#9 DONE 0.8s
+
+#10 exporting to image
+#10 exporting layers
+#10 exporting layers 0.2s done
+#10 exporting manifest sha256:d6a6bdeac67c3c45b498a7e666ecb4230bbb286859f5551d208fe308a512f457 0.0s done
+#10 exporting config sha256:6ded6e0c3cef997e50d20dcf472ed49e6f6626908cdeec7db3f4fe086ce39f03 0.0s done
+#10 exporting attestation manifest sha256:de59f0edb97c3057f1521a3adbc41bc4a33d8e15689e20ef0bc55cbf104fad40 0.0s done
+#10 exporting manifest list sha256:f849d9a245fa6e8e153c70bed0f77125756e2c1d8e613debe57927190684070b
+#10 exporting manifest list sha256:f849d9a245fa6e8e153c70bed0f77125756e2c1d8e613debe57927190684070b 0.0s done
+#10 naming to docker.io/library/vs-notice-web:lab done
+#10 unpacking to docker.io/library/vs-notice-web:lab 0.1s done
+#10 DONE 0.5s
+
+#11 resolving provenance for metadata file
+#11 DONE 0.0s
+ Image vs-notice-web:lab Built 
+ Container w03notice-web-1 Recreate 
+ Container w03notice-web-1 Recreated 
+ Container w03notice-web-1 Starting 
+ Container w03notice-web-1 Started 

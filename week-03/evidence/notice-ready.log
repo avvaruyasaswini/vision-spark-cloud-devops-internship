@@ -1,0 +1,43 @@
+NAME                IMAGE               COMMAND                  SERVICE   CREATED          STATUS                    PORTS
+w03notice-proxy-1   nginx:alpine        "/docker-entrypoint.…"   proxy     16 seconds ago   Up 3 seconds              127.0.0.1:8080->80/tcp
+w03notice-web-1     vs-notice-web:lab   "python -m http.serv…"   web       16 seconds ago   Up 15 seconds (healthy)   8000/tcp
+HTTP/1.1 200 OK
+Server: nginx/1.31.11
+Date: Wed, 30 Dec 2026 05:52:10 GMT
+Content-Type: text/html
+Content-Length: 280
+Connection: keep-alive
+Last-Modified: Wed, 30 Dec 2026 05:13:49 GMT
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Library Home</title>
+</head>
+<body>
+    <h1>Welcome to the Campus Library</h1>
+    <p>Find the latest updates and library notices.</p>
+    <a href="/notice.html">View Library Notice</a>
+</body>
+</html>
+HTTP/1.1 200 OK
+Server: nginx/1.31.11
+Date: Wed, 30 Dec 2026 05:52:10 GMT
+Content-Type: text/html
+Content-Length: 257
+Connection: keep-alive
+Last-Modified: Wed, 30 Dec 2026 05:13:49 GMT
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Library Notice</title>
+</head>
+<body>
+    <h1>Library Notice</h1>
+    <p>The library will open from 9 AM to 5 PM on Saturday.</p>
+    <a href="/">Back to Home</a>
+</body>
+</html>

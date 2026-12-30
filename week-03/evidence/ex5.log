@@ -1,0 +1,20 @@
+e55c4608638e2624cd6b337f542b7e7edc60ec45ae83ea9fac7b6f7e2458764c
+e809697704b6af97c7bba6ec4c9be7ebbef8697124714debfcd615f25f39905d
+docker: Error response from daemon: failed to set up container networking: driver failed programming external connectivity on endpoint w03-ex5-conflict (5f806502d1ff9c0c33ee08df718614265377e6ec0e4e89e6c3f4348b5139203f): Bind for 127.0.0.1:8080 failed: port is already allocated
+
+Run 'docker run --help' for more information
+CONTAINER ID   IMAGE        COMMAND                  CREATED         STATUS        PORTS                    NAMES
+e809697704b6   w03-ex3:v2   "/docker-entrypoint.…"   1 second ago    Created                                w03-ex5-conflict
+e55c4608638e   w03-ex3:v1   "/docker-entrypoint.…"   2 seconds ago   Up 1 second   127.0.0.1:8080->80/tcp   w03-ex5a
+w03-ex5-conflict
+57bbbae42fc7ae15730a201cb0f16ec145fa19bef04d50c9f5f05425b6814334
+80/tcp -> 127.0.0.1:8080
+80/tcp -> 127.0.0.1:8081
+8080:
+<h1>Version one</h1>
+8081:
+<h1>Version two</h1>
+w03-ex5a
+w03-ex5b
+w03-ex5a
+w03-ex5b
